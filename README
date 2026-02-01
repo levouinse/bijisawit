@@ -1,0 +1,42 @@
+bijisawit - simple terminal
+---------------------------
+bijisawit is a simple terminal emulator for X which sucks less.
+
+This is a modified version of st (simple terminal) from suckless.org.
+Original st: https://st.suckless.org/
+
+Requirements
+------------
+In order to build bijisawit you need the Xlib header files.
+
+
+Installation
+------------
+Edit config.mk to match your local setup (bijisawit is installed into
+the /usr/local namespace by default).
+
+Afterwards enter the following command to build and install bijisawit (if
+necessary as root):
+
+    make clean install
+
+
+Running bijisawit
+-----------------
+If you did not install bijisawit with make clean install, you must compile
+the bijisawit terminfo entry with the following command:
+
+    tic -sx bijisawit.info
+
+See the man page for additional details.
+
+Get the source
+--------------
+    git clone https://github.com/levouinse/bijisawit
+
+Credits
+-------
+Modified by sofinco
+Based on st (simple terminal) by suckless.org
+Based on Aurélien APTEL <aurelien dot aptel at gmail dot com> bt source code.
+

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Bijisawit Terminal
+GenericName=Terminal Emulator
+Comment=Simple terminal emulator for X
+Exec=bijisawit
+Icon=utilities-terminal
+Terminal=false
+Type=Application
+Categories=System;TerminalEmulator;
+Keywords=terminal;shell;console;command;
+StartupNotify=true
